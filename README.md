@@ -3,7 +3,7 @@
 ## About me
 I'm **Jean Bizeul**, an aspiring developer and a 5th-year student at **Epitech Nantes**.
 
-I love low level developpement and doing stuff from scratch.
+I love graphics programming and doing stuff from scratch.
 
 ## How to Reach Me
 
