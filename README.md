@@ -1,7 +1,7 @@
 # 👋 Hello there !
 
 ## About me
-I'm **Jean Bizeul**, an aspiring developer and a 2nd-year student at **Epitech Nantes**.
+I'm **Jean Bizeul**, an aspiring developer and a 5th-year student at **Epitech Nantes**.
 
 I love low level developpement and doing stuff from scratch.
 
